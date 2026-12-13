@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#151333"/>
+      <stop offset="1" stop-color="#10233A"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="220" y1="65" x2="920" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="0.52" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -300 0 1050 60)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#orb)"/>
+  <circle cx="1010" cy="172" r="112" stroke="url(#glow)" stroke-opacity=".25"/>
+  <circle cx="1010" cy="172" r="78" stroke="url(#glow)" stroke-opacity=".38"/>
+  <circle cx="1010" cy="172" r="42" stroke="url(#glow)" stroke-opacity=".55"/>
+  <path d="M928 172h164M1010 90v164M952 114l116 116M1068 114 952 230" stroke="url(#glow)" stroke-opacity=".25"/>
+  <circle cx="1010" cy="172" r="8" fill="url(#glow)"/>
+  <path d="M72 70h56" stroke="url(#glow)" stroke-width="4" stroke-linecap="round"/>
+  <text x="72" y="157" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="64" font-weight="750" letter-spacing="-2">Hi, I'm Debraj.</text>
+  <text x="75" y="207" fill="#C4B5FD" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="3">BUILDING IN THE OPEN</text>
+  <text x="75" y="253" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="19">AI agents · Voice · 3D experiences · Open-source tools</text>
+  <text x="75" y="302" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" letter-spacing="1">IDEAS INTO THINGS PEOPLE CAN USE</text>
+</svg>
